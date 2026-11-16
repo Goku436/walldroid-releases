@@ -1,6 +1,6 @@
 {
-  "version": "1.2",
-  "code": 3,
-  "notes": "Dynamic wallpapers, self-updates, and pick photos from Samsung Gallery",
-  "apk": "https://github.com/Goku436/walldroid-releases/releases/download/v1.2/Walldroid-1.2.apk"
+  "version": "1.2.2",
+  "code": 5,
+  "notes": "Lock screen videos for Samsung (Set → Lock screen video). Report a problem: share a .txt bug report from the home screen or the editor menu.",
+  "apk": "https://github.com/Goku436/walldroid-releases/releases/download/v1.2.2/Walldroid-1.2.2.apk"
 }
