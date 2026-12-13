@@ -1,6 +1,6 @@
 {
-  "version": "1.2.3",
-  "code": 6,
-  "notes": "Fixes Lock screen video stopping after the first clip. Problem reports now say more about what went wrong.",
-  "apk": "https://github.com/Goku436/walldroid-releases/releases/download/v1.2.3/Walldroid-1.2.3.apk"
+  "version": "1.2.5",
+  "code": 8,
+  "notes": "New: Files used. Long-press a collage (or the editor's ⋮ menu) to see every photo and video it uses: name, cell, length, size, and whether it's still on the phone. Copy or share the list. Walldroid now remembers file names, so they stay known after files are moved off the phone.\nAlso: live wallpaper works on the Samsung lock screen.",
+  "apk": "https://github.com/Goku436/walldroid-releases/releases/download/v1.2.5/Walldroid-1.2.5.apk"
 }
